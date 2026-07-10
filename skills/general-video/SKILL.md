@@ -24,7 +24,7 @@ metadata: { "tags": "orchestrator, general-video, fallback, freeform, compositio
 
 ### Discovery — open-ended requests only
 
-For vague, exploratory requests ("make something for our brand", "a cool intro") — understand intent before picking colors:
+For vague, exploratory requests ("make something for our brand", "a cool intro") — understand intent before picking colors. Read the remembered defaults first (`hyperframes-core/references/brief-contract.md` § 2, Remembered defaults): a remembered destination or audience becomes the recommended answer, its receipt naming the source project. A named recipe goes further — "like last time" or a recipe name: `media-use` → `scripts/recipe.mjs use` fills design, structure, and brief from the frozen bundle (confirm with one question first).
 
 - **Audience** — who watches? developers / executives / general consumers?
 - **Platform** — where does it play? social (15s) / website hero / product demo / internal?
@@ -63,6 +63,8 @@ Before writing HTML, think at a high level:
 4. **Timing** — which clips drive duration, where transitions land, the pacing.
 5. **Layout** — build the end state first (see below).
 6. **Animate** — then add motion via `hyperframes-animation`.
+
+**Plan on a board when there's a story to review.** For a multi-scene narrative piece in collaborative mode — or whenever the user asks for a storyboard — don't keep the plan in your head: write it as `STORYBOARD.md` (`hyperframes-core/references/storyboard-format.md`; one `## Frame N` per scene, `status: outline`, a declared `src`) and run the review loop (`hyperframes-core/references/review-loop.md`): the board opens itself, the plan is presented as a proposal, wireframe sketches are offered before the full build, and each scene is marked `built` as its sketch lands and `animated` as you finish it. The sketch pass is this skill's layout-before-animation with the user watching — the confirmed wireframe **is** the end state you then animate. Single-scene pieces, trivial edits, and autonomous runs skip the board and plan inline as above.
 
 ## Layout Before Animation
 

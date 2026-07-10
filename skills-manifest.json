@@ -6,7 +6,7 @@
       "files": 144
     },
     "faceless-explainer": {
-      "hash": "09bc257e79dabebc",
+      "hash": "e92b2d69f90dc859",
       "files": 18
     },
     "figma": {
@@ -14,11 +14,11 @@
       "files": 2
     },
     "general-video": {
-      "hash": "67f3dae100541eed",
+      "hash": "a9fc26e52f6acabe",
       "files": 1
     },
     "hyperframes": {
-      "hash": "132596767485f923",
+      "hash": "47f82d8393592344",
       "files": 1
     },
     "hyperframes-animation": {
@@ -26,12 +26,12 @@
       "files": 99
     },
     "hyperframes-cli": {
-      "hash": "8ca3bef87f169ba1",
+      "hash": "3debfac5d7216214",
       "files": 7
     },
     "hyperframes-core": {
-      "hash": "511a6283a5dbd7ea",
-      "files": 14
+      "hash": "25fa15b7ec6b8ff1",
+      "files": 15
     },
     "hyperframes-creative": {
       "hash": "d60c84ddca9ea6db",
@@ -46,8 +46,8 @@
       "files": 10
     },
     "media-use": {
-      "hash": "f6f3af6648b1bd81",
-      "files": 122
+      "hash": "89d1719ed24ae7da",
+      "files": 128
     },
     "motion-graphics": {
       "hash": "0f1ac928e387a74c",
@@ -58,11 +58,11 @@
       "files": 132
     },
     "pr-to-video": {
-      "hash": "a93fde2b33b26e75",
+      "hash": "1f64a03c4dacf0f6",
       "files": 22
     },
     "product-launch-video": {
-      "hash": "14404973ef5d38a0",
+      "hash": "01acd1cb59d1dab7",
       "files": 20
     },
     "remotion-to-hyperframes": {
