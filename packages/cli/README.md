@@ -49,6 +49,16 @@ npx hyperframes render -o output.mp4
 npx hyperframes render -c ./my-composition.html -o output.mp4
 ```
 
+### `publish`
+
+Upload a project and create a stable public URL:
+
+```bash
+npx hyperframes publish
+npx hyperframes publish ./my-video
+npx hyperframes publish --yes
+```
+
 ### `lint`
 
 Validate your Hyperframes HTML:
